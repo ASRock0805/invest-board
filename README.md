@@ -25,6 +25,13 @@ calculation core, built from the private `invest-suite` monorepo and published
 here as static assets. This repository is a deployment artifact; please do not
 edit generated files by hand.
 
+## Engineering Documentation
+
+The source monorepo maintains full IEEE / ISO / WCAG specification
+documents (requirements, architecture, data model, UML, interface contracts,
+verification traceability, human-centered design, and accessibility
+conformance).
+
 ## Privacy Notice
 
 This public site contains only public market data and an anonymized demo
