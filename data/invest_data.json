@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24 17:53",
+  "generated_at": "2026-12-24 18:03",
   "mode": "postmarket",
   "mode_label": "盤後",
   "tw_date": "2026-12-24",
@@ -72,10 +72,10 @@
     },
     "TWD=X": {
       "name": "美元兌新台幣",
-      "value": 33.031,
-      "move1": -0.14,
+      "value": 33.029,
+      "move1": -0.15,
       "move5": -0.11,
-      "ytd": 5.52,
+      "ytd": 5.51,
       "as_of": "2026-12-24",
       "error": false
     },
@@ -90,28 +90,28 @@
     },
     "^VIX": {
       "name": "波動率指數",
-      "value": 15.6,
-      "move1": -0.51,
-      "move5": -23.45,
-      "ytd": 7.51,
+      "value": 15.62,
+      "move1": -0.38,
+      "move5": -23.36,
+      "ytd": 7.65,
       "as_of": "2026-12-24",
       "error": false
     },
     "BTC-USD": {
       "name": "比特幣",
-      "value": 48238.7812,
-      "move1": 2.64,
-      "move5": 2.53,
-      "ytd": -45.64,
+      "value": 48216.8086,
+      "move1": 2.59,
+      "move5": 2.49,
+      "ytd": -45.66,
       "as_of": "2026-12-24",
       "error": false
     },
     "ETH-USD": {
       "name": "以太幣",
-      "value": 1572.64,
-      "move1": 3.18,
-      "move5": 0.59,
-      "ytd": -47.59,
+      "value": 1571.73,
+      "move1": 3.12,
+      "move5": 0.54,
+      "ytd": -47.62,
       "as_of": "2026-12-24",
       "error": false
     },
@@ -169,7 +169,7 @@
         "short": 37.2,
         "bias": 23.6,
         "level": 30.0,
-        "sentiment": 87.2
+        "sentiment": 87.1
       },
       "rsi": 37.5,
       "pct_b": 0.369,
@@ -862,7 +862,7 @@
         "short": 36.9,
         "bias": 23.4,
         "level": 29.5,
-        "sentiment": 87.2
+        "sentiment": 87.1
       },
       "rsi": 37.1,
       "pct_b": 0.367,
@@ -1555,7 +1555,7 @@
         "short": 30.9,
         "bias": 23.5,
         "level": 34.3,
-        "sentiment": 87.2
+        "sentiment": 87.1
       },
       "rsi": 33.9,
       "pct_b": 0.279,
