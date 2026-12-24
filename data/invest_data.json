@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24 17:32",
+  "generated_at": "2026-12-24 17:33",
   "mode": "postmarket",
   "mode_label": "盤後",
   "tw_date": "2026-12-24",
@@ -90,28 +90,28 @@
     },
     "^VIX": {
       "name": "波動率指數",
-      "value": 15.58,
-      "move1": -0.64,
-      "move5": -23.55,
-      "ytd": 7.37,
+      "value": 15.59,
+      "move1": -0.57,
+      "move5": -23.5,
+      "ytd": 7.44,
       "as_of": "2026-12-24",
       "error": false
     },
     "BTC-USD": {
       "name": "比特幣",
-      "value": 48163.9102,
-      "move1": 2.48,
-      "move5": 2.37,
-      "ytd": -45.72,
+      "value": 48203.8516,
+      "move1": 2.56,
+      "move5": 2.46,
+      "ytd": -45.67,
       "as_of": "2026-12-24",
       "error": false
     },
     "ETH-USD": {
       "name": "以太幣",
-      "value": 1570.46,
-      "move1": 3.04,
-      "move5": 0.45,
-      "ytd": -47.66,
+      "value": 1570.86,
+      "move1": 3.07,
+      "move5": 0.48,
+      "ytd": -47.64,
       "as_of": "2026-12-24",
       "error": false
     },
