@@ -1,0 +1,244 @@
+// Copyright (c) 2026 invest-suite contributors.
+// SPDX-License-Identifier: MIT
+//
+// Single data contract shared by the Python pipeline, TypeScript applications,
+// and the Rust core. Field names use snake_case in the schema; generated code
+// exposes idiomatic names in each language.
+
+syntax = "proto3";
+
+package invest.v1;
+
+option go_package = "github.com/ASRock0805/invest-suite/schema/invest/v1;investv1";
+option java_multiple_files = true;
+option java_package = "io.github.asrock0805.invest.v1";
+
+// One public market quote with its own observation date.
+message MarketQuote {
+  // Provider symbol, for example ^TWII or 006208.TW.
+  string symbol = 1;
+  // Human-readable instrument name.
+  string name = 2;
+  // Latest value when available.
+  optional double value = 3;
+  // One-session percentage move.
+  optional double move_1d_pct = 4;
+  // Five-session percentage move.
+  optional double move_5d_pct = 5;
+  // Year-to-date percentage move.
+  optional double ytd_pct = 6;
+  // Observation date in ISO 8601 calendar format.
+  optional string as_of = 7;
+  // Whether the provider failed for this quote.
+  bool error = 8;
+}
+
+// Taiwan institutional, futures, and margin indicators.
+message ChipsSnapshot {
+  // Observation date in ISO 8601 calendar format.
+  optional string as_of = 1;
+  // Foreign investor net flow in TWD billions.
+  optional double foreign_net_billion = 2;
+  // Investment trust net flow in TWD billions.
+  optional double trust_net_billion = 3;
+  // Dealer net flow in TWD billions.
+  optional double dealer_net_billion = 4;
+  // Combined institutional net flow in TWD billions.
+  optional double total_net_billion = 5;
+  // Foreign index futures net contracts.
+  optional int64 futures_net_contracts = 6;
+  // Foreign index futures long contracts.
+  optional int64 futures_long_contracts = 7;
+  // Foreign index futures short contracts.
+  optional int64 futures_short_contracts = 8;
+  // Margin balance in TWD billions.
+  optional double margin_balance_billion = 9;
+  // Market margin maintenance ratio as a percentage.
+  optional double maintenance_pct = 10;
+  // Coverage label reported by the source, for example 1247/1254.
+  optional string matched = 11;
+}
+
+// One dated point in a price and moving-average series.
+message PriceSeriesPoint {
+  // Observation date in ISO 8601 calendar format.
+  string as_of = 1;
+  // Adjusted close price.
+  double adjusted_close = 2;
+  // Twenty-session moving average when available.
+  optional double ma20 = 3;
+  // Sixty-session moving average when available.
+  optional double ma60 = 4;
+  // Two-hundred-session moving average when available.
+  optional double ma200 = 5;
+}
+
+// One support or resistance level.
+message PriceLevel {
+  // Level label, for example MA20 or recent low.
+  string label = 1;
+  // Level price.
+  double price = 2;
+}
+
+// One forward-looking trigger condition.
+message ForwardTrigger {
+  // Trigger label shown to the user.
+  string label = 1;
+  // Trigger price when the condition is price-based.
+  optional double price = 2;
+  // Trigger temperature when the condition is score-based.
+  optional double temperature = 3;
+  // Whether the trigger is currently active.
+  bool active = 4;
+}
+
+// Aggregated alert and warning state for a dashboard snapshot.
+message AlertSummary {
+  // Active alert messages.
+  repeated string alerts = 1;
+  // Non-fatal data warnings.
+  repeated string warnings = 2;
+  // Whether any input series is stale or incomplete.
+  bool data_warning = 3;
+}
+
+// Technical signal report for one watched ETF.
+message SignalReport {
+  // Provider ticker, for example 006208.TW.
+  string ticker = 1;
+  // Human-readable ETF name.
+  string name = 2;
+  // Observation date in ISO 8601 calendar format.
+  optional string as_of = 3;
+  // Latest close price.
+  optional double close = 4;
+  // One-session percentage move.
+  optional double move_pct = 5;
+  // Composite temperature score from zero to one hundred.
+  optional double temperature = 6;
+  // Temperature zone label.
+  string zone = 7;
+  // Named temperature subscores.
+  map<string, double> subscores = 8;
+  // Fourteen-session relative strength index.
+  optional double rsi14 = 9;
+  // Bollinger band percent B.
+  optional double bollinger_pct_b = 10;
+  // Percentage bias from the twenty-session moving average.
+  optional double bias20_pct = 11;
+  // Percentage bias from the sixty-session moving average.
+  optional double bias60_pct = 12;
+  // Percentage bias from the two-hundred-session moving average.
+  optional double bias200_pct = 13;
+  // Drawdown from the trailing high as a percentage.
+  optional double drawdown_pct = 14;
+  // Trailing price percentile from zero to one hundred.
+  optional double percentile = 15;
+  // Twenty-session annualized volatility as a percentage.
+  optional double volatility_pct = 16;
+  // Moving-average alignment label.
+  string alignment = 17;
+  // Support levels sorted nearest first.
+  repeated PriceLevel supports = 18;
+  // Resistance levels sorted nearest first.
+  repeated PriceLevel resistances = 19;
+  // Whether this report contains stale or incomplete inputs.
+  bool data_warning = 20;
+  // Human-readable anomaly notes.
+  repeated string anomalies = 21;
+  // Most recent ex-dividend date when known.
+  optional string last_ex_date = 22;
+  // Ex-dividend note when available.
+  optional string ex_note = 23;
+  // Dated price series, normally the latest 120 sessions.
+  repeated PriceSeriesPoint series = 24;
+  // Whether signal calculation failed.
+  bool error = 25;
+  // Forward trigger conditions evaluated for this ETF.
+  repeated ForwardTrigger triggers = 26;
+}
+
+// Complete public dashboard snapshot.
+message MarketSnapshot {
+  // Generation timestamp in Asia/Taipei local time.
+  string generated_at = 1;
+  // Machine-readable session mode.
+  string mode = 2;
+  // Human-readable session mode label.
+  string mode_label = 3;
+  // Taiwan market observation date.
+  optional string tw_as_of = 4;
+  // United States market observation date.
+  optional string us_as_of = 5;
+  // Named alert thresholds.
+  map<string, double> thresholds = 6;
+  // Alert and warning summary.
+  AlertSummary alert_summary = 7;
+  // Public market quotes keyed by provider symbol.
+  map<string, MarketQuote> market = 8;
+  // Taiwan chips snapshot.
+  ChipsSnapshot chips = 9;
+  // Watched ETF signal reports.
+  repeated SignalReport signals = 10;
+}
+
+// One locally imported or anonymous demo holding.
+message HoldingPosition {
+  // Stable local identifier.
+  string id = 1;
+  // Instrument symbol.
+  string symbol = 2;
+  // Human-readable instrument name.
+  string name = 3;
+  // Number of shares held.
+  double shares = 4;
+  // Average acquisition cost per share.
+  double average_cost = 5;
+  // Current or demo price per share.
+  double price = 6;
+  // Target portfolio weight as a percentage.
+  double target_weight_pct = 7;
+  // Expected dividend yield as a percentage.
+  double dividend_yield_pct = 8;
+  // Shares pledged as loan collateral.
+  double pledged_shares = 9;
+  // Shares currently lent out.
+  double lent_shares = 10;
+}
+
+// One securities-backed lending position for local import and export only.
+message LendingPosition {
+  // Stable local identifier.
+  string id = 1;
+  // Collateral instrument symbol.
+  string collateral_symbol = 2;
+  // Number of collateral shares.
+  double collateral_shares = 3;
+  // Outstanding loan balance in TWD.
+  double loan_balance = 4;
+  // Annual interest rate as a percentage.
+  double annual_rate_pct = 5;
+  // Loan start date in ISO 8601 calendar format.
+  optional string started_on = 6;
+}
+
+// Local-only portfolio snapshot; public pages load anonymous demo data only.
+message PortfolioSnapshot {
+  // Schema version for local import compatibility.
+  uint32 schema_version = 1;
+  // Human-readable snapshot label.
+  string label = 2;
+  // Snapshot date in ISO 8601 calendar format.
+  string as_of = 3;
+  // Cash balance in TWD.
+  double cash = 4;
+  // Total loan balance in TWD.
+  double loan_balance = 5;
+  // Weighted annual loan rate as a percentage.
+  double loan_rate_pct = 6;
+  // Holding positions.
+  repeated HoldingPosition positions = 7;
+  // Lending positions.
+  repeated LendingPosition lending_positions = 8;
+}

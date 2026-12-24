@@ -1,0 +1,403 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://asrock0805.github.io/invest-board/schemas/invest-data.schema.json",
+  "title": "InvestData snapshot (IFC-001)",
+  "type": "object",
+  "required": [
+    "generated_at",
+    "mode",
+    "mode_label",
+    "tw_date",
+    "us_date",
+    "thresholds",
+    "alerts",
+    "warnings",
+    "data_warning",
+    "market",
+    "chips",
+    "etfs"
+  ],
+  "properties": {
+    "generated_at": {
+      "type": "string"
+    },
+    "mode": {
+      "type": "string",
+      "enum": [
+        "premarket",
+        "postmarket"
+      ]
+    },
+    "mode_label": {
+      "type": "string"
+    },
+    "tw_date": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "us_date": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "thresholds": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "number"
+      }
+    },
+    "alerts": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "warnings": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "data_warning": {
+      "type": "boolean"
+    },
+    "market": {
+      "type": "object",
+      "additionalProperties": {
+        "$ref": "#/$defs/marketQuote"
+      }
+    },
+    "chips": {
+      "$ref": "#/$defs/chips"
+    },
+    "etfs": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/etfSignal"
+      }
+    }
+  },
+  "$defs": {
+    "marketQuote": {
+      "type": "object",
+      "required": [
+        "name",
+        "value",
+        "move1",
+        "as_of"
+      ],
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "value": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "move1": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "move5": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "ytd": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "as_of": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "error": {
+          "type": "boolean"
+        }
+      }
+    },
+    "chips": {
+      "type": "object",
+      "properties": {
+        "date": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "foreign": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "trust": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "dealer": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "total": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "futures_net": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "futures_long": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "futures_short": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "margin_balance": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "maintenance": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "matched": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "priceLevel": {
+      "type": "array",
+      "prefixItems": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "number"
+        }
+      ],
+      "items": false,
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "etfSignal": {
+      "type": "object",
+      "required": [
+        "ticker",
+        "name",
+        "as_of",
+        "close",
+        "move",
+        "temp",
+        "zone"
+      ],
+      "properties": {
+        "ticker": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "as_of": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "close": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "move": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "temp": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 100
+        },
+        "zone": {
+          "type": "string"
+        },
+        "subscores": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "number"
+          }
+        },
+        "rsi": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "pct_b": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "bias20": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "bias60": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "bias200": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "drawdown": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "percentile": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "volatility": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "alignment": {
+          "type": "string"
+        },
+        "supports": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/priceLevel"
+          }
+        },
+        "resistances": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/priceLevel"
+          }
+        },
+        "data_warning": {
+          "type": "boolean"
+        },
+        "anomalies": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "last_ex_date": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "ex_note": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "series": {
+          "type": "object",
+          "properties": {
+            "dates": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "adj": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              }
+            },
+            "ma20": {
+              "type": "array",
+              "items": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              }
+            },
+            "ma60": {
+              "type": "array",
+              "items": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              }
+            },
+            "ma200": {
+              "type": "array",
+              "items": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              }
+            }
+          }
+        },
+        "error": {
+          "type": "boolean"
+        }
+      }
+    }
+  }
+}

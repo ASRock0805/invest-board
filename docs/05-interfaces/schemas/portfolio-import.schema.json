@@ -1,0 +1,103 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://asrock0805.github.io/invest-board/schemas/portfolio-import.schema.json",
+  "title": "Portfolio import snapshot (IFC-002)",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "label",
+    "positions"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "type": "integer",
+      "const": 1
+    },
+    "label": {
+      "type": "string",
+      "minLength": 1
+    },
+    "loanAmount": {
+      "type": "number",
+      "minimum": 0
+    },
+    "loanRate": {
+      "type": "number",
+      "minimum": 0
+    },
+    "positions": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/position"
+      }
+    },
+    "asOf": {
+      "type": "string"
+    },
+    "cash": {
+      "type": "number",
+      "minimum": 0
+    },
+    "loanBalance": {
+      "type": "number",
+      "minimum": 0
+    }
+  },
+  "$defs": {
+    "position": {
+      "type": "object",
+      "required": [
+        "id",
+        "symbol",
+        "name",
+        "shares",
+        "averageCost",
+        "price",
+        "targetWeight",
+        "dividendYield"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "symbol": {
+          "type": "string",
+          "minLength": 1
+        },
+        "name": {
+          "type": "string"
+        },
+        "shares": {
+          "type": "number",
+          "minimum": 0
+        },
+        "averageCost": {
+          "type": "number",
+          "minimum": 0
+        },
+        "price": {
+          "type": "number",
+          "minimum": 0
+        },
+        "targetWeight": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "dividendYield": {
+          "type": "number",
+          "minimum": 0
+        },
+        "pledgedShares": {
+          "type": "number",
+          "minimum": 0
+        },
+        "lentShares": {
+          "type": "number",
+          "minimum": 0
+        }
+      }
+    }
+  }
+}

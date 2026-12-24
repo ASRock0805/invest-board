@@ -1,0 +1,238 @@
+{
+  "color": {
+    "primitive": {
+      "ink": {
+        "$value": "oklch(0.22 0.035 255)",
+        "$type": "color",
+        "$description": "Base ink"
+      },
+      "paper": {
+        "$value": "oklch(0.975 0.012 250)",
+        "$type": "color",
+        "$description": "Base paper"
+      },
+      "accent": {
+        "$value": "oklch(0.72 0.16 75)",
+        "$type": "color",
+        "$description": "Base amber accent"
+      },
+      "up": {
+        "$value": "oklch(0.55 0.21 25)",
+        "$type": "color",
+        "$description": "Taiwan gain red"
+      },
+      "down": {
+        "$value": "oklch(0.52 0.16 155)",
+        "$type": "color",
+        "$description": "Taiwan loss green"
+      }
+    },
+    "semantic": {
+      "light": {
+        "bg": {
+          "$value": "oklch(0.965 0.014 250)",
+          "$type": "color",
+          "$description": "Light theme --bg"
+        },
+        "surface": {
+          "$value": "oklch(0.995 0.004 250)",
+          "$type": "color",
+          "$description": "Light theme --surface"
+        },
+        "text": {
+          "$value": "oklch(0.22 0.035 255)",
+          "$type": "color",
+          "$description": "Light theme --text"
+        },
+        "muted": {
+          "$value": "oklch(0.37 0.035 255)",
+          "$type": "color",
+          "$description": "Light theme --muted"
+        },
+        "border": {
+          "$value": "oklch(0.82 0.025 255)",
+          "$type": "color",
+          "$description": "Light theme --border"
+        },
+        "accent": {
+          "$value": "oklch(0.62 0.16 72)",
+          "$type": "color",
+          "$description": "Light theme --accent"
+        },
+        "accent-ink": {
+          "$value": "oklch(0.19 0.05 72)",
+          "$type": "color",
+          "$description": "Light theme --accent-ink"
+        },
+        "up": {
+          "$value": "oklch(0.5 0.21 25)",
+          "$type": "color",
+          "$description": "Light theme --up"
+        },
+        "down": {
+          "$value": "oklch(0.43 0.15 155)",
+          "$type": "color",
+          "$description": "Light theme --down"
+        },
+        "warning-bg": {
+          "$value": "oklch(0.94 0.07 85)",
+          "$type": "color",
+          "$description": "Light theme --warning-bg"
+        },
+        "danger-bg": {
+          "$value": "oklch(0.94 0.055 25)",
+          "$type": "color",
+          "$description": "Light theme --danger-bg"
+        }
+      },
+      "dark": {
+        "bg": {
+          "$value": "oklch(0.16 0.035 255)",
+          "$type": "color",
+          "$description": "Dark theme --bg"
+        },
+        "surface": {
+          "$value": "oklch(0.21 0.04 255)",
+          "$type": "color",
+          "$description": "Dark theme --surface"
+        },
+        "text": {
+          "$value": "oklch(0.95 0.012 250)",
+          "$type": "color",
+          "$description": "Dark theme --text"
+        },
+        "muted": {
+          "$value": "oklch(0.8 0.025 255)",
+          "$type": "color",
+          "$description": "Dark theme --muted"
+        },
+        "border": {
+          "$value": "oklch(0.38 0.045 255)",
+          "$type": "color",
+          "$description": "Dark theme --border"
+        },
+        "accent": {
+          "$value": "oklch(0.78 0.16 78)",
+          "$type": "color",
+          "$description": "Dark theme --accent"
+        },
+        "accent-ink": {
+          "$value": "oklch(0.2 0.045 72)",
+          "$type": "color",
+          "$description": "Dark theme --accent-ink"
+        },
+        "up": {
+          "$value": "oklch(0.72 0.19 25)",
+          "$type": "color",
+          "$description": "Dark theme --up"
+        },
+        "down": {
+          "$value": "oklch(0.72 0.16 155)",
+          "$type": "color",
+          "$description": "Dark theme --down"
+        },
+        "warning-bg": {
+          "$value": "oklch(0.3 0.07 80)",
+          "$type": "color",
+          "$description": "Dark theme --warning-bg"
+        },
+        "danger-bg": {
+          "$value": "oklch(0.3 0.07 25)",
+          "$type": "color",
+          "$description": "Dark theme --danger-bg"
+        }
+      }
+    }
+  },
+  "font": {
+    "sans": {
+      "$value": [
+        "PingFang TC",
+        "Noto Sans TC",
+        "Microsoft JhengHei",
+        "system-ui",
+        "sans-serif"
+      ],
+      "$type": "fontFamily",
+      "$description": "UI font stack"
+    }
+  },
+  "spacing": {
+    "space-1": {
+      "$value": "4px",
+      "$type": "dimension",
+      "$description": "8pt grid step 1"
+    },
+    "space-2": {
+      "$value": "8px",
+      "$type": "dimension",
+      "$description": "8pt grid step 2"
+    },
+    "space-3": {
+      "$value": "12px",
+      "$type": "dimension",
+      "$description": "8pt grid step 3"
+    },
+    "space-4": {
+      "$value": "16px",
+      "$type": "dimension",
+      "$description": "8pt grid step 4"
+    },
+    "space-5": {
+      "$value": "20px",
+      "$type": "dimension",
+      "$description": "8pt grid step 5"
+    },
+    "space-6": {
+      "$value": "24px",
+      "$type": "dimension",
+      "$description": "8pt grid step 6"
+    },
+    "space-7": {
+      "$value": "28px",
+      "$type": "dimension",
+      "$description": "8pt grid step 7"
+    },
+    "space-8": {
+      "$value": "32px",
+      "$type": "dimension",
+      "$description": "8pt grid step 8"
+    }
+  },
+  "radius": {
+    "card": {
+      "$value": "1rem",
+      "$type": "dimension",
+      "$description": "Card radius --radius-card"
+    },
+    "pill": {
+      "$value": "999px",
+      "$type": "dimension",
+      "$description": "Pill radius"
+    }
+  },
+  "size": {
+    "touch-target": {
+      "$value": "44px",
+      "$type": "dimension",
+      "$description": "Minimum touch target"
+    },
+    "header-mobile": {
+      "$value": "85px",
+      "$type": "dimension",
+      "$description": "Measured two-line mobile header"
+    }
+  },
+  "shadow": {
+    "light": {
+      "$value": "0 12px 32px oklch(0.25 0.04 255 / 0.12)",
+      "$type": "shadow",
+      "$description": "Light elevation"
+    },
+    "dark": {
+      "$value": "0 14px 36px oklch(0 0 0 / 0.32)",
+      "$type": "shadow",
+      "$description": "Dark elevation"
+    }
+  }
+}

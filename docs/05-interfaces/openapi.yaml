@@ -1,0 +1,57 @@
+openapi: 3.1.0
+info:
+  title: Invest Board Static Data Contract
+  version: 1.0.0
+  description: >
+    Read-only static file contract for the GitHub Pages deployment.
+    There is no application server and no write API; every path below is a
+    pre-generated static file. External quote URL templates are client-side
+    link contracts, not proxied endpoints.
+servers:
+  - url: https://asrock0805.github.io/invest-board
+paths:
+  /data/invest_data.json:
+    get:
+      operationId: getInvestDataJson
+      summary: Market snapshot as JSON (IFC-001)
+      responses:
+        '200':
+          description: Snapshot document
+          content:
+            application/json:
+              schema:
+                $ref: './schemas/invest-data.schema.json'
+  /data/invest_data.pb:
+    get:
+      operationId: getInvestDataProtobuf
+      summary: Market snapshot as Protobuf binary (schema/invest.proto, invest.v1)
+      responses:
+        '200':
+          description: Binary MarketSnapshot message
+          content:
+            application/octet-stream:
+              schema:
+                type: string
+                format: binary
+  /manifest.webmanifest:
+    get:
+      operationId: getWebAppManifest
+      summary: PWA web app manifest
+      responses:
+        '200':
+          description: Manifest document
+          content:
+            application/manifest+json:
+              schema:
+                type: object
+                properties:
+                  name: { type: string }
+                  short_name: { type: string }
+                  display: { type: string }
+                  theme_color: { type: string }
+x-external-quote-templates:
+  taiwanYahoo: 'https://tw.stock.yahoo.com/quote/{symbol}'
+  taiwanTradingViewSearch: 'https://www.tradingview.com/search/?query={symbol}'
+  usYahoo: 'https://finance.yahoo.com/quote/{symbol}'
+  usTradingView: 'https://www.tradingview.com/symbols/{symbol}/'
+  keywordSearch: 'https://tw.stock.yahoo.com/search?p={keyword}'
