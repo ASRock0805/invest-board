@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25 05:52",
-  "mode": "postmarket",
-  "mode_label": "盤後",
+  "generated_at": "2026-12-25 07:57",
+  "mode": "premarket",
+  "mode_label": "盤前",
   "tw_date": "2026-12-24",
   "us_date": "2026-12-24",
   "thresholds": {
@@ -77,10 +77,10 @@
     },
     "TWD=X": {
       "name": "美元兌新台幣",
-      "value": 32.994,
-      "move1": -0.25,
-      "move5": -0.22,
-      "ytd": 5.4,
+      "value": 32.984,
+      "move1": -0.28,
+      "move5": -0.25,
+      "ytd": 5.37,
       "as_of": "2026-12-24",
       "error": false
     },
@@ -104,19 +104,19 @@
     },
     "BTC-USD": {
       "name": "比特幣",
-      "value": 48509.9805,
-      "move1": 3.22,
-      "move5": 3.11,
-      "ytd": -45.33,
+      "value": 49272.3086,
+      "move1": 4.84,
+      "move5": 4.73,
+      "ytd": -44.47,
       "as_of": "2026-12-24",
       "error": false
     },
     "ETH-USD": {
       "name": "以太幣",
-      "value": 1547.13,
-      "move1": 1.51,
-      "move5": -1.04,
-      "ytd": -48.44,
+      "value": 1562.6899,
+      "move1": 2.53,
+      "move5": -0.04,
+      "ytd": -47.92,
       "as_of": "2026-12-24",
       "error": false
     },
@@ -154,9 +154,9 @@
     "trust": -49.9,
     "dealer": 20.69,
     "total": 223.79,
-    "futures_net": -98603,
-    "futures_long": 6379,
-    "futures_short": 104982,
+    "futures_net": -99484,
+    "futures_long": 6071,
+    "futures_short": 105555,
     "margin_balance": 4203.95,
     "maintenance": 154.46,
     "matched": "1244/1253"
