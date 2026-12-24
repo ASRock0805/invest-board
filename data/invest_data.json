@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24 18:44",
+  "generated_at": "2026-12-24 19:00",
   "mode": "postmarket",
   "mode_label": "盤後",
   "tw_date": "2026-12-24",
@@ -13,7 +13,9 @@
     "daily_move_pct": 3.0
   },
   "alerts": [],
-  "warnings": [],
+  "warnings": [
+    "台股籌碼資料暫時無法取得"
+  ],
   "data_warning": false,
   "market": {
     "^SOX": {
@@ -72,10 +74,10 @@
     },
     "TWD=X": {
       "name": "美元兌新台幣",
-      "value": 33.03,
-      "move1": -0.14,
-      "move5": -0.11,
-      "ytd": 5.52,
+      "value": 33.034,
+      "move1": -0.13,
+      "move5": -0.1,
+      "ytd": 5.53,
       "as_of": "2026-12-24",
       "error": false
     },
@@ -99,19 +101,19 @@
     },
     "BTC-USD": {
       "name": "比特幣",
-      "value": 48277.1289,
-      "move1": 2.72,
-      "move5": 2.62,
-      "ytd": -45.59,
+      "value": 48094.0391,
+      "move1": 2.33,
+      "move5": 2.23,
+      "ytd": -45.8,
       "as_of": "2026-12-24",
       "error": false
     },
     "ETH-USD": {
       "name": "以太幣",
-      "value": 1568.9,
-      "move1": 2.94,
-      "move5": 0.35,
-      "ytd": -47.71,
+      "value": 1562.3,
+      "move1": 2.51,
+      "move5": -0.07,
+      "ytd": -47.93,
       "as_of": "2026-12-24",
       "error": false
     },
@@ -144,17 +146,17 @@
     }
   },
   "chips": {
-    "date": "2026-12-24",
-    "foreign": 253.0,
-    "trust": -27.09,
-    "dealer": 20.69,
-    "total": 246.59,
-    "futures_net": -98603,
-    "futures_long": 6379,
-    "futures_short": 104982,
+    "date": null,
+    "foreign": null,
+    "trust": null,
+    "dealer": null,
+    "total": null,
+    "futures_net": null,
+    "futures_long": null,
+    "futures_short": null,
     "margin_balance": null,
     "maintenance": null,
-    "matched": "1247/1254"
+    "matched": null
   },
   "etfs": [
     {
