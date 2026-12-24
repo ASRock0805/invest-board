@@ -66,3 +66,17 @@ guards verified. Any failure blocks deployment acceptance.
 | A11Y-003 | 12-accessibility | 2.5.8 target size | Measured >= 44x44 px |
 | A11Y-004 | 12-accessibility | 3.3.7 redundant entry | Recent lookups <= 5 |
 | A11Y-005 | 13-usability | Participant protocol | Pending External Cohort |
+
+
+## Rust Parity Status: Verified Reference & Parity Core
+
+Production schedule remains on Python for dynamic watchlist agility; WASM
+build retained as optional client-side acceleration. Parity fixtures cover
+006208.TW, 0050.TW, 0056.TW, 2330.TW, and an 80-session short-history
+boundary series within <= 1e-4 (floats) and <= 0.01 (money).
+
+## Watchlist Configuration
+
+Edit `config/watchlist.json` (symbol, name, market tw/us, asset_type
+etf/stock, optional thresholds) and rerun the pipeline; no Python or
+frontend code changes are required to add, remove, or replace symbols.
