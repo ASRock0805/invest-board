@@ -1,0 +1,18 @@
+flowchart LR
+  subgraph domain["packages/domain"]
+    CALC[Pure calculations]
+    ADAPT["Adapters: Yahoo/TWSE/TAIFEX/FRED, normalizeInvestData"]
+    STRAT["Strategies: threshold alerts, staged entry"]
+    REPO["Repositories: LocalStorage / MemoryFallback / FileIO"]
+    CONTRACT[Protobuf contract adapter]
+    QUICK[quickLookup parser and prompt builder]
+  end
+  subgraph ds["packages/design-system"]
+    CHART["LineChart with scrub/pinch/measure"]
+    LADDER[PriceLadder]
+    DIALOG[QuickLookupDialog]
+    HEADER[CompactHeader]
+  end
+  CHART --> CALC
+  DIALOG --> QUICK
+  HEADER --> DIALOG

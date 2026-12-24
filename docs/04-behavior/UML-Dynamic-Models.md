@@ -5,6 +5,16 @@ machine are mutually exclusive and jointly exhaustive (MECE).
 
 ## 1. Daily Data Pipeline (Sequence)
 
+<!-- mermaid-svg:start id="uml-pipeline-sequence" -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/diagrams/uml-pipeline-sequence-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="../assets/diagrams/uml-pipeline-sequence-light.svg">
+  <img alt="uml pipeline sequence diagram" src="../assets/diagrams/uml-pipeline-sequence-light.svg">
+</picture>
+
+<details>
+<summary>View Mermaid source</summary>
+
 ```mermaid
 sequenceDiagram
   participant Pipe as Python pipeline (fin-data)
@@ -24,8 +34,20 @@ sequenceDiagram
   end
   App->>App: label stale series, suppress stale alerts
 ```
+</details>
+<!-- mermaid-svg:end -->
 
 ## 2. Interactive Chart State Machine
+
+<!-- mermaid-svg:start id="uml-chart-state" -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/diagrams/uml-chart-state-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="../assets/diagrams/uml-chart-state-light.svg">
+  <img alt="uml chart state diagram" src="../assets/diagrams/uml-chart-state-light.svg">
+</picture>
+
+<details>
+<summary>View Mermaid source</summary>
 
 ```mermaid
 stateDiagram-v2
@@ -46,32 +68,56 @@ stateDiagram-v2
     single-point when one finger lifts first.
   end note
 ```
+</details>
+<!-- mermaid-svg:end -->
 
 ## 3. Quick Lookup Activity Model
+
+<!-- mermaid-svg:start id="uml-quick-lookup-activity" -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/diagrams/uml-quick-lookup-activity-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="../assets/diagrams/uml-quick-lookup-activity-light.svg">
+  <img alt="uml quick lookup activity diagram" src="../assets/diagrams/uml-quick-lookup-activity-light.svg">
+</picture>
+
+<details>
+<summary>View Mermaid source</summary>
 
 ```mermaid
 flowchart TD
   A[Raw input] --> B[Split on space, comma, plus, slash, vs]
   B --> C{Deduplicate, cap 5 tokens}
   C --> D{Classify token}
-  D -->|4-6 digits or digits+letter| TW[Taiwan: Yahoo TW quote + TradingView search]
-  D -->|1-5 letters, hyphen, caret index| US[US: Yahoo Finance + TradingView symbol]
-  D -->|Chinese or other| KW[Keyword: Yahoo TW site search]
+  D -->|4-6 digits or digits+letter| TW["Taiwan: Yahoo TW quote + TradingView search"]
+  D -->|1-5 letters, hyphen, caret index| US["US: Yahoo Finance + TradingView symbol"]
+  D -->|Chinese or other| KW["Keyword: Yahoo TW site search"]
   TW --> E[Render external links]
   US --> E
   KW --> E
-  E --> F{Tokens >= 2}
+  E --> F{"Tokens >= 2"}
   F -->|yes| G[Comparison prompt]
   F -->|no| H[Single deep-dive prompt]
   G --> I{Include portfolio}
   H --> I
-  I -->|yes| J[Append anonymized weights: symbol + percent only]
+  I -->|yes| J["Append anonymized weights: symbol + percent only"]
   I -->|no| K[Copy prompt via CopyPromptCommand]
   J --> K
   K -->|clipboard blocked| L[Manual-copy fallback area]
 ```
+</details>
+<!-- mermaid-svg:end -->
 
 ## 4. Portfolio Import / Export (Sequence)
+
+<!-- mermaid-svg:start id="uml-portfolio-sequence" -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/diagrams/uml-portfolio-sequence-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="../assets/diagrams/uml-portfolio-sequence-light.svg">
+  <img alt="uml portfolio sequence diagram" src="../assets/diagrams/uml-portfolio-sequence-light.svg">
+</picture>
+
+<details>
+<summary>View Mermaid source</summary>
 
 ```mermaid
 sequenceDiagram
@@ -96,3 +142,5 @@ sequenceDiagram
   User->>App: export
   App-->>User: download snapshot JSON
 ```
+</details>
+<!-- mermaid-svg:end -->

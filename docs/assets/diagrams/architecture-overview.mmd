@@ -1,0 +1,9 @@
+flowchart LR
+  PY[Python data pipeline] --> JSON[invest_data.json]
+  JSON --> PB[invest_data.pb]
+  JSON --> SF["Singlefile: embedded JSON, zero CDN"]
+  PB --> PAGES[GitHub Pages PWA]
+  JSON --> PAGES
+  PAGES --> DASH[Dashboard]
+  PAGES --> DEMO[Anonymized portfolio demo]
+  RUST[Rust invest-core] -. parity fixtures .-> PY

@@ -2,6 +2,16 @@
 
 ## Sitemap
 
+<!-- mermaid-svg:start id="ia-sitemap" -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/diagrams/ia-sitemap-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="../assets/diagrams/ia-sitemap-light.svg">
+  <img alt="ia sitemap diagram" src="../assets/diagrams/ia-sitemap-light.svg">
+</picture>
+
+<details>
+<summary>View Mermaid source</summary>
+
 ```mermaid
 flowchart TB
   subgraph Dashboard
@@ -17,15 +27,29 @@ flowchart TB
   QL[Quick lookup dialog] -. cross-site .-> Dashboard
   QL -. cross-site .-> Portfolio
 ```
+</details>
+<!-- mermaid-svg:end -->
 
 ## Core Task Flow
 
+<!-- mermaid-svg:start id="ia-task-flow" -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/diagrams/ia-task-flow-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="../assets/diagrams/ia-task-flow-light.svg">
+  <img alt="ia task flow diagram" src="../assets/diagrams/ia-task-flow-light.svg">
+</picture>
+
+<details>
+<summary>View Mermaid source</summary>
+
 ```mermaid
 flowchart LR
-  A[10 s: KPI and temperature] --> B[1 min: ladder, subscores, chart]
-  B --> C[3 min: staged-entry / maintenance scenario]
+  A["10 s: KPI and temperature"] --> B["1 min: ladder, subscores, chart"]
+  B --> C["3 min: staged-entry / maintenance scenario"]
   C --> D[Copy AI prompt or external quote]
 ```
+</details>
+<!-- mermaid-svg:end -->
 
 ## Cognitive Psychology: Quantitative Mapping
 

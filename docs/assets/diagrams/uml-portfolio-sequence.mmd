@@ -1,0 +1,21 @@
+sequenceDiagram
+  participant User
+  participant App as Portfolio app
+  participant Repo as Repository abstraction
+  participant LS as LocalStorageRepo
+  participant Mem as MemoryFallbackRepo
+  User->>App: import JSON file or paste
+  App->>App: validate against portfolio-import schema
+  alt invalid
+    App-->>User: reject, keep current state
+  else valid
+    App->>Repo: save snapshot
+    Repo->>LS: setItem
+    alt storage blocked (sandbox)
+      LS-->>Repo: throws / unavailable
+      Repo->>Mem: keep in-memory copy
+    end
+    App-->>User: render imported positions
+  end
+  User->>App: export
+  App-->>User: download snapshot JSON

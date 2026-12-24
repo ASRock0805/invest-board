@@ -5,30 +5,52 @@ Standards: IEEE 1016 viewpoints; C4 Model levels 1-4. Components carry
 
 ## C4 Level 1: System Context (ARCH-001)
 
+<!-- mermaid-svg:start id="sdd-c4-context" -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/diagrams/sdd-c4-context-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="../assets/diagrams/sdd-c4-context-light.svg">
+  <img alt="sdd c4 context diagram" src="../assets/diagrams/sdd-c4-context-light.svg">
+</picture>
+
+<details>
+<summary>View Mermaid source</summary>
+
 ```mermaid
 flowchart LR
-  USER[Owner-analyst / public visitor] --> SYS[Invest Suite static sites]
+  USER["Owner-analyst / public visitor"] --> SYS[Invest Suite static sites]
   PIPE[Python data pipeline] --> SYS
-  SYS --> EXT[Yahoo / TradingView external quote pages]
+  SYS --> EXT["Yahoo / TradingView external quote pages"]
   SYS --> AI[Private AI assistant chat via copied prompt]
 ```
+</details>
+<!-- mermaid-svg:end -->
 
 ## C4 Level 2: Container Diagram (ARCH-002)
+
+<!-- mermaid-svg:start id="sdd-c4-container" -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/diagrams/sdd-c4-container-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="../assets/diagrams/sdd-c4-container-light.svg">
+  <img alt="sdd c4 container diagram" src="../assets/diagrams/sdd-c4-container-light.svg">
+</picture>
+
+<details>
+<summary>View Mermaid source</summary>
 
 ```mermaid
 flowchart TB
   subgraph Pages[GitHub Pages PWA]
     DASH[Dashboard app]
     DEMO[Portfolio demo app]
-    DATA[data/invest_data.pb + .json]
+    DATA["data/invest_data.pb + .json"]
   end
   subgraph Offline[Singlefile builds]
     SFD[Dashboard singlefile]
     SFP[Portfolio singlefile]
   end
-  DOMAIN[packages/domain]
-  DS[packages/design-system]
-  RUST[crates/invest-core Rust/WASM]
+  DOMAIN["packages/domain"]
+  DS["packages/design-system"]
+  RUST["crates/invest-core Rust/WASM"]
   DASH --> DOMAIN
   DEMO --> DOMAIN
   DASH --> DS
@@ -36,21 +58,33 @@ flowchart TB
   DASH --> DATA
   RUST -. parity verified .-> DOMAIN
 ```
+</details>
+<!-- mermaid-svg:end -->
 
 ## C4 Level 3: Component Diagram (ARCH-003)
 
+<!-- mermaid-svg:start id="sdd-c4-component" -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/diagrams/sdd-c4-component-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="../assets/diagrams/sdd-c4-component-light.svg">
+  <img alt="sdd c4 component diagram" src="../assets/diagrams/sdd-c4-component-light.svg">
+</picture>
+
+<details>
+<summary>View Mermaid source</summary>
+
 ```mermaid
 flowchart LR
-  subgraph domain[packages/domain]
+  subgraph domain["packages/domain"]
     CALC[Pure calculations]
-    ADAPT[Adapters: Yahoo/TWSE/TAIFEX/FRED, normalizeInvestData]
-    STRAT[Strategies: threshold alerts, staged entry]
-    REPO[Repositories: LocalStorage / MemoryFallback / FileIO]
+    ADAPT["Adapters: Yahoo/TWSE/TAIFEX/FRED, normalizeInvestData"]
+    STRAT["Strategies: threshold alerts, staged entry"]
+    REPO["Repositories: LocalStorage / MemoryFallback / FileIO"]
     CONTRACT[Protobuf contract adapter]
     QUICK[quickLookup parser and prompt builder]
   end
-  subgraph ds[packages/design-system]
-    CHART[LineChart with scrub/pinch/measure]
+  subgraph ds["packages/design-system"]
+    CHART["LineChart with scrub/pinch/measure"]
     LADDER[PriceLadder]
     DIALOG[QuickLookupDialog]
     HEADER[CompactHeader]
@@ -59,6 +93,8 @@ flowchart LR
   DIALOG --> QUICK
   HEADER --> DIALOG
 ```
+</details>
+<!-- mermaid-svg:end -->
 
 ## IEEE 1016 Viewpoints
 

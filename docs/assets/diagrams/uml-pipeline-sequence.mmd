@@ -1,0 +1,17 @@
+sequenceDiagram
+  participant Pipe as Python pipeline (fin-data)
+  participant JSON as invest_data.json
+  participant PB as invest_data.pb
+  participant Pages as GitHub Pages
+  participant App as Dashboard app
+  Pipe->>JSON: publish snapshot with per-series as_of dates
+  Pipe->>PB: encode via Protobuf contract
+  Pipe->>Pages: deploy site + data (chore(deploy) commit)
+  App->>Pages: GET /data/invest_data.pb
+  alt Protobuf decode succeeds
+    Pages-->>App: binary snapshot
+  else decode or fetch fails
+    App->>Pages: GET /data/invest_data.json
+    Pages-->>App: JSON snapshot (fallback)
+  end
+  App->>App: label stale series, suppress stale alerts

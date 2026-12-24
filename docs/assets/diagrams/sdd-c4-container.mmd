@@ -1,0 +1,19 @@
+flowchart TB
+  subgraph Pages[GitHub Pages PWA]
+    DASH[Dashboard app]
+    DEMO[Portfolio demo app]
+    DATA["data/invest_data.pb + .json"]
+  end
+  subgraph Offline[Singlefile builds]
+    SFD[Dashboard singlefile]
+    SFP[Portfolio singlefile]
+  end
+  DOMAIN["packages/domain"]
+  DS["packages/design-system"]
+  RUST["crates/invest-core Rust/WASM"]
+  DASH --> DOMAIN
+  DEMO --> DOMAIN
+  DASH --> DS
+  DEMO --> DS
+  DASH --> DATA
+  RUST -. parity verified .-> DOMAIN

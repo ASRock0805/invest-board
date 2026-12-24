@@ -1,0 +1,67 @@
+erDiagram
+  INSTRUMENT ||--o{ MARKET_QUOTE : "quoted as"
+  INSTRUMENT ||--o{ DAILY_PRICE_SERIES : "has"
+  INSTRUMENT ||--o{ SIGNAL_EVALUATION : "evaluated by"
+  SIGNAL_EVALUATION ||--o{ PRICE_LEVEL : "derives"
+  PORTFOLIO_PROFILE ||--o{ HOLDING_POSITION : "contains"
+  INSTRUMENT ||--o{ HOLDING_POSITION : "held as"
+  HOLDING_POSITION ||--o{ LENDING_CONTRACT : "collateralizes"
+  INSTRUMENT {
+    string symbol PK
+    string name
+    string market
+  }
+  MARKET_QUOTE {
+    string symbol FK
+    date as_of PK
+    double value
+    double move_1d_pct
+  }
+  DAILY_PRICE_SERIES {
+    string symbol FK
+    date as_of PK
+    double adjusted_close
+    double ma20
+    double ma60
+    double ma200
+  }
+  SIGNAL_EVALUATION {
+    string symbol FK
+    date as_of PK
+    double temperature
+    double rsi14
+    string zone
+  }
+  PRICE_LEVEL {
+    string symbol FK
+    date as_of FK
+    string side PK
+    int rank PK
+    double price
+  }
+  CHIPS_DAILY {
+    date as_of PK
+    double foreign_net_billion
+    double trust_net_billion
+    double dealer_net_billion
+    int futures_net_contracts
+    double maintenance_pct
+  }
+  PORTFOLIO_PROFILE {
+    string profile_id PK
+    string label
+  }
+  HOLDING_POSITION {
+    string position_id PK
+    string profile_id FK
+    string symbol FK
+    double shares
+    double average_cost
+    double target_weight
+  }
+  LENDING_CONTRACT {
+    string contract_id PK
+    string position_id FK
+    double loan_amount
+    double annual_rate_pct
+  }

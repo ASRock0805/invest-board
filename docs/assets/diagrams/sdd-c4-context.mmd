@@ -1,0 +1,5 @@
+flowchart LR
+  USER["Owner-analyst / public visitor"] --> SYS[Invest Suite static sites]
+  PIPE[Python data pipeline] --> SYS
+  SYS --> EXT["Yahoo / TradingView external quote pages"]
+  SYS --> AI[Private AI assistant chat via copied prompt]

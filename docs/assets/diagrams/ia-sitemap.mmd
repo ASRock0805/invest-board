@@ -1,0 +1,13 @@
+flowchart TB
+  subgraph Dashboard
+    OV[Overview] --> LAD[Ladder]
+    OV --> CROSS[Cross-market and chips]
+    OV --> SCEN[Scenarios]
+  end
+  subgraph Portfolio
+    ALLOC[Allocation] --> PNL[Profit and loss]
+    ALLOC --> RISK[Risk]
+    ALLOC --> BAL[Rebalance]
+  end
+  QL[Quick lookup dialog] -. cross-site .-> Dashboard
+  QL -. cross-site .-> Portfolio

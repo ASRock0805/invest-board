@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24 19:49",
+  "generated_at": "2026-12-24 20:13",
   "mode": "postmarket",
   "mode_label": "盤後",
   "tw_date": "2026-12-24",
@@ -72,10 +72,10 @@
     },
     "TWD=X": {
       "name": "美元兌新台幣",
-      "value": 33.015,
-      "move1": -0.19,
-      "move5": -0.16,
-      "ytd": 5.47,
+      "value": 33.011,
+      "move1": -0.2,
+      "move5": -0.17,
+      "ytd": 5.45,
       "as_of": "2026-12-24",
       "error": false
     },
@@ -90,28 +90,28 @@
     },
     "^VIX": {
       "name": "波動率指數",
-      "value": 15.58,
-      "move1": -0.64,
-      "move5": -23.55,
-      "ytd": 7.37,
+      "value": 15.63,
+      "move1": -0.32,
+      "move5": -23.31,
+      "ytd": 7.72,
       "as_of": "2026-12-24",
       "error": false
     },
     "BTC-USD": {
       "name": "比特幣",
-      "value": 48187.8203,
-      "move1": 2.53,
-      "move5": 2.43,
-      "ytd": -45.69,
+      "value": 48268.7812,
+      "move1": 2.7,
+      "move5": 2.6,
+      "ytd": -45.6,
       "as_of": "2026-12-24",
       "error": false
     },
     "ETH-USD": {
       "name": "以太幣",
-      "value": 1557.04,
-      "move1": 2.16,
-      "move5": -0.4,
-      "ytd": -48.11,
+      "value": 1561.88,
+      "move1": 2.48,
+      "move5": -0.09,
+      "ytd": -47.94,
       "as_of": "2026-12-24",
       "error": false
     },
@@ -169,7 +169,7 @@
         "short": 37.2,
         "bias": 23.6,
         "level": 30.0,
-        "sentiment": 87.2
+        "sentiment": 87.0
       },
       "rsi": 37.5,
       "pct_b": 0.369,
@@ -856,13 +856,13 @@
       "as_of": "2026-12-24",
       "close": 89.25,
       "move": 2.53,
-      "temp": 41.1,
+      "temp": 41.0,
       "zone": "中性常態（紀律續抱區）",
       "subscores": {
         "short": 36.9,
         "bias": 23.4,
         "level": 29.5,
-        "sentiment": 87.2
+        "sentiment": 87.0
       },
       "rsi": 37.1,
       "pct_b": 0.367,
@@ -1555,7 +1555,7 @@
         "short": 30.9,
         "bias": 23.5,
         "level": 34.3,
-        "sentiment": 87.2
+        "sentiment": 87.0
       },
       "rsi": 33.9,
       "pct_b": 0.279,

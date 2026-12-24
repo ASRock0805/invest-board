@@ -1,0 +1,19 @@
+flowchart TD
+  A[Raw input] --> B[Split on space, comma, plus, slash, vs]
+  B --> C{Deduplicate, cap 5 tokens}
+  C --> D{Classify token}
+  D -->|4-6 digits or digits+letter| TW["Taiwan: Yahoo TW quote + TradingView search"]
+  D -->|1-5 letters, hyphen, caret index| US["US: Yahoo Finance + TradingView symbol"]
+  D -->|Chinese or other| KW["Keyword: Yahoo TW site search"]
+  TW --> E[Render external links]
+  US --> E
+  KW --> E
+  E --> F{"Tokens >= 2"}
+  F -->|yes| G[Comparison prompt]
+  F -->|no| H[Single deep-dive prompt]
+  G --> I{Include portfolio}
+  H --> I
+  I -->|yes| J["Append anonymized weights: symbol + percent only"]
+  I -->|no| K[Copy prompt via CopyPromptCommand]
+  J --> K
+  K -->|clipboard blocked| L[Manual-copy fallback area]

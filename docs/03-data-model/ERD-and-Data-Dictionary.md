@@ -6,6 +6,16 @@ mapping. Entities carry `ENT-xxx` identifiers.
 
 ## 1. ER Diagram
 
+<!-- mermaid-svg:start id="erd-3nf" -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/diagrams/erd-3nf-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="../assets/diagrams/erd-3nf-light.svg">
+  <img alt="erd 3nf diagram" src="../assets/diagrams/erd-3nf-light.svg">
+</picture>
+
+<details>
+<summary>View Mermaid source</summary>
+
 ```mermaid
 erDiagram
   INSTRUMENT ||--o{ MARKET_QUOTE : "quoted as"
@@ -75,6 +85,8 @@ erDiagram
     double annual_rate_pct
   }
 ```
+</details>
+<!-- mermaid-svg:end -->
 
 ## 2. Normalization Proof (1NF to 3NF)
 

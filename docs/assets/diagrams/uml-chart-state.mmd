@@ -1,0 +1,17 @@
+stateDiagram-v2
+  [*] --> Idle
+  Idle --> SinglePointScrub: pointer down / hover [touches = 1]
+  SinglePointScrub --> Idle: pointer up [measure mode off]
+  Idle --> MeasureSelectingP1: measure mode on, tap point 1
+  MeasureSelectingP1 --> RangeLocked: tap point 2
+  Idle --> PinchActive: touchstart [touches = 2] / gesturestart
+  SinglePointScrub --> PinchActive: second finger down [touches = 2]
+  PinchActive --> RangeLocked: touchend [isPinchingRef released after lock]
+  RangeLocked --> Idle: clear button / tap empty area
+  RangeLocked --> SinglePointScrub: new single tap [measure mode off]
+  note right of PinchActive
+    Non-passive listeners call preventDefault
+    to block iOS Safari page zoom.
+    isPinchingRef prevents flicker back to
+    single-point when one finger lifts first.
+  end note
