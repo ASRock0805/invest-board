@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24 18:16",
+  "generated_at": "2026-12-24 18:34",
   "mode": "postmarket",
   "mode_label": "盤後",
   "tw_date": "2026-12-24",
@@ -72,7 +72,7 @@
     },
     "TWD=X": {
       "name": "美元兌新台幣",
-      "value": 33.031,
+      "value": 33.032,
       "move1": -0.14,
       "move5": -0.11,
       "ytd": 5.52,
@@ -90,28 +90,28 @@
     },
     "^VIX": {
       "name": "波動率指數",
-      "value": 15.58,
-      "move1": -0.64,
-      "move5": -23.55,
-      "ytd": 7.37,
+      "value": 15.59,
+      "move1": -0.57,
+      "move5": -23.5,
+      "ytd": 7.44,
       "as_of": "2026-12-24",
       "error": false
     },
     "BTC-USD": {
       "name": "比特幣",
-      "value": 48083.0,
-      "move1": 2.31,
-      "move5": 2.2,
-      "ytd": -45.81,
+      "value": 48263.7812,
+      "move1": 2.69,
+      "move5": 2.59,
+      "ytd": -45.61,
       "as_of": "2026-12-24",
       "error": false
     },
     "ETH-USD": {
       "name": "以太幣",
-      "value": 1563.5,
-      "move1": 2.58,
-      "move5": 0.01,
-      "ytd": -47.89,
+      "value": 1567.3199,
+      "move1": 2.83,
+      "move5": 0.25,
+      "ytd": -47.76,
       "as_of": "2026-12-24",
       "error": false
     },
@@ -856,7 +856,7 @@
       "as_of": "2026-12-24",
       "close": 89.25,
       "move": 2.53,
-      "temp": 41.1,
+      "temp": 41.0,
       "zone": "中性常態（紀律續抱區）",
       "subscores": {
         "short": 36.9,
