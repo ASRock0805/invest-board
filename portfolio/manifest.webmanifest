@@ -1,0 +1,13 @@
+{
+  "name": "投資組合",
+  "short_name": "投資組合",
+  "display": "standalone",
+  "start_url": "./",
+  "scope": "./",
+  "background_color": "#0F172A",
+  "theme_color": "#0F172A",
+  "icons": [
+    { "src": "./apple-touch-icon.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
