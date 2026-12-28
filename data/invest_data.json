@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29 02:21",
+  "generated_at": "2026-12-29 02:33",
   "mode": "postmarket",
   "mode_label": "盤後",
   "tw_date": "2026-12-28",
@@ -19,52 +19,53 @@
     "進場提醒：006208.TW 199.90 元／溫度 38.1，已達第一批進場條件（≤195.92 元或溫度≤40）"
   ],
   "warnings": [
+    "部分跨市場報價暫時無法取得",
     "台股報價落後（籌碼日 2026-12-28；加權指數 2026-12-24），落後標的不觸發溫度／進場警示"
   ],
   "data_warning": false,
   "market": {
     "^SOX": {
       "name": "費城半導體指數",
-      "value": 9677.5,
-      "move1": -0.67,
-      "move5": -5.07,
-      "ytd": 31.35,
+      "value": 9698.1133,
+      "move1": -0.46,
+      "move5": -4.87,
+      "ytd": 31.63,
       "as_of": "2026-12-28",
       "error": false
     },
     "TSM": {
       "name": "台積電 ADR",
-      "value": 344.19,
-      "move1": -1.13,
-      "move5": -3.06,
-      "ytd": 7.69,
+      "value": 344.855,
+      "move1": -0.94,
+      "move5": -2.87,
+      "ytd": 7.9,
       "as_of": "2026-12-28",
       "error": false
     },
     "^GSPC": {
       "name": "標普 500",
-      "value": 7405.1899,
-      "move1": -0.35,
-      "move5": 1.42,
-      "ytd": 7.97,
+      "value": 7413.8999,
+      "move1": -0.23,
+      "move5": 1.54,
+      "ytd": 8.1,
       "as_of": "2026-12-28",
       "error": false
     },
     "^NDX": {
       "name": "那斯達克 100",
-      "value": 27813.5566,
-      "move1": -0.68,
-      "move5": -0.05,
-      "ytd": 10.34,
+      "value": 27859.6465,
+      "move1": -0.51,
+      "move5": 0.12,
+      "ytd": 10.53,
       "as_of": "2026-12-28",
       "error": false
     },
     "^DJI": {
       "name": "道瓊工業指數",
-      "value": 50488.3203,
-      "move1": -0.1,
-      "move5": 1.84,
-      "ytd": 4.35,
+      "value": 50528.1602,
+      "move1": -0.02,
+      "move5": 1.92,
+      "ytd": 4.44,
       "as_of": "2026-12-28",
       "error": false
     },
@@ -79,46 +80,46 @@
     },
     "TWD=X": {
       "name": "美元兌新台幣",
-      "value": 33.054,
-      "move1": 0.0,
+      "value": 33.051,
+      "move1": -0.01,
       "move5": -0.14,
-      "ytd": 5.59,
+      "ytd": 5.58,
       "as_of": "2026-12-28",
       "error": false
     },
     "^TNX": {
       "name": "美債 10 年殖利率",
-      "value": 5.046,
-      "move1": 0.36,
-      "move5": 1.35,
-      "ytd": 20.52,
+      "value": 5.044,
+      "move1": 0.32,
+      "move5": 1.31,
+      "ytd": 20.47,
       "as_of": "2026-12-28",
       "error": false
     },
     "^VIX": {
       "name": "波動率指數",
-      "value": 15.87,
-      "move1": 7.09,
-      "move5": -8.74,
-      "ytd": 9.37,
-      "as_of": "2026-12-28",
-      "error": false
+      "value": null,
+      "move1": null,
+      "move5": null,
+      "ytd": null,
+      "as_of": null,
+      "error": true
     },
     "BTC-USD": {
       "name": "比特幣",
-      "value": 48503.1484,
-      "move1": -1.49,
-      "move5": 3.2,
-      "ytd": -45.34,
+      "value": 48518.4297,
+      "move1": -1.46,
+      "move5": 3.23,
+      "ytd": -45.32,
       "as_of": "2026-12-28",
       "error": false
     },
     "ETH-USD": {
       "name": "以太幣",
-      "value": 1541.54,
-      "move1": -2.28,
-      "move5": 1.14,
-      "ytd": -48.62,
+      "value": 1541.3101,
+      "move1": -2.3,
+      "move5": 1.13,
+      "ytd": -48.63,
       "as_of": "2026-12-28",
       "error": false
     },
@@ -176,7 +177,7 @@
         "short": 40.6,
         "bias": 23.2,
         "level": 28.9,
-        "sentiment": 68.5
+        "sentiment": 68.6
       },
       "rsi": 46.0,
       "pct_b": 0.352,
@@ -869,7 +870,7 @@
         "short": 40.7,
         "bias": 23.2,
         "level": 28.5,
-        "sentiment": 68.5
+        "sentiment": 68.6
       },
       "rsi": 46.0,
       "pct_b": 0.353,
@@ -1562,7 +1563,7 @@
         "short": 34.4,
         "bias": 23.2,
         "level": 33.3,
-        "sentiment": 68.5
+        "sentiment": 68.6
       },
       "rsi": 40.9,
       "pct_b": 0.279,
