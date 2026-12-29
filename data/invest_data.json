@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29 16:45",
+  "generated_at": "2026-12-29 17:06",
   "mode": "postmarket",
   "mode_label": "盤後",
   "tw_date": "2026-12-29",
@@ -72,10 +72,10 @@
     },
     "TWD=X": {
       "name": "美元兌新台幣",
-      "value": 33.049,
-      "move1": 0.19,
-      "move5": -0.17,
-      "ytd": 5.58,
+      "value": 33.004,
+      "move1": 0.06,
+      "move5": -0.3,
+      "ytd": 5.43,
       "as_of": "2026-12-29",
       "error": false
     },
@@ -90,28 +90,28 @@
     },
     "^VIX": {
       "name": "波動率指數",
-      "value": 15.55,
-      "move1": 0.78,
-      "move5": -8.53,
-      "ytd": 7.17,
+      "value": 15.65,
+      "move1": 1.43,
+      "move5": -7.94,
+      "ytd": 7.86,
       "as_of": "2026-12-29",
       "error": false
     },
     "BTC-USD": {
       "name": "比特幣",
-      "value": 48765.4609,
-      "move1": -0.41,
-      "move5": -0.86,
-      "ytd": -45.04,
+      "value": 48690.9297,
+      "move1": -0.56,
+      "move5": -1.01,
+      "ytd": -45.13,
       "as_of": "2026-12-29",
       "error": false
     },
     "ETH-USD": {
       "name": "以太幣",
-      "value": 1563.0699,
-      "move1": -0.62,
-      "move5": 0.2,
-      "ytd": -47.9,
+      "value": 1560.35,
+      "move1": -0.8,
+      "move5": 0.02,
+      "ytd": -48.0,
       "as_of": "2026-12-29",
       "error": false
     },
@@ -163,13 +163,13 @@
       "as_of": "2026-12-29",
       "close": 204.3,
       "move": 1.67,
-      "temp": 46.6,
+      "temp": 46.5,
       "zone": "中性常態（紀律續抱區）",
       "subscores": {
         "short": 48.5,
         "bias": 28.5,
         "level": 33.7,
-        "sentiment": 87.3
+        "sentiment": 87.0
       },
       "rsi": 50.7,
       "pct_b": 0.463,
@@ -856,13 +856,13 @@
       "as_of": "2026-12-29",
       "close": 90.8,
       "move": 2.19,
-      "temp": 47.0,
+      "temp": 46.9,
       "zone": "中性常態（紀律續抱區）",
       "subscores": {
         "short": 50.1,
         "bias": 29.0,
         "level": 33.3,
-        "sentiment": 87.3
+        "sentiment": 87.0
       },
       "rsi": 51.4,
       "pct_b": 0.489,
@@ -1555,7 +1555,7 @@
         "short": 47.3,
         "bias": 29.3,
         "level": 38.0,
-        "sentiment": 87.3
+        "sentiment": 87.0
       },
       "rsi": 49.0,
       "pct_b": 0.456,
