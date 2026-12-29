@@ -1,5 +1,7 @@
 # Invest Board
 
+![Preact TypeScript](https://img.shields.io/badge/Preact-TypeScript-0F4C81?style=flat-square&labelColor=24292F) ![PWA Protobuf](https://img.shields.io/badge/PWA-Protobuf-0F766E?style=flat-square&labelColor=24292F) [![Live Dashboard](https://img.shields.io/badge/Live-Dashboard-9A3412?style=flat-square&labelColor=24292F)](https://asrock0805.github.io/invest-board/) ![License MIT](https://img.shields.io/badge/License-MIT-15803D?style=flat-square&labelColor=24292F)
+
 Live Taiwan ETF and cross-market investment dashboard featuring interactive
 range-return charts, valuation thermometers, scenario calculators, and an
 anonymized portfolio demo.
