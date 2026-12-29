@@ -1,7 +1,7 @@
 {
   "name": "投資組合",
   "short_name": "投資組合",
-  "id": "./",
+  "id": "/invest-board/portfolio/",
   "display": "standalone",
   "start_url": "./",
   "scope": "./",

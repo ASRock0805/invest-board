@@ -1,7 +1,7 @@
 {
   "name": "投資儀表板",
   "short_name": "投資儀表板",
-  "id": "./",
+  "id": "/invest-board/",
   "display": "standalone",
   "start_url": "./",
   "scope": "./",
