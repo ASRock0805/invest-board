@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29 15:05",
+  "generated_at": "2026-12-29 15:43",
   "mode": "postmarket",
   "mode_label": "盤後",
   "tw_date": "2026-12-29",
@@ -72,10 +72,10 @@
     },
     "TWD=X": {
       "name": "美元兌新台幣",
-      "value": 33.038,
-      "move1": 0.16,
-      "move5": -0.2,
-      "ytd": 5.54,
+      "value": 33.071,
+      "move1": 0.26,
+      "move5": -0.1,
+      "ytd": 5.65,
       "as_of": "2026-12-29",
       "error": false
     },
@@ -99,19 +99,19 @@
     },
     "BTC-USD": {
       "name": "比特幣",
-      "value": 48887.5,
-      "move1": -0.71,
-      "move5": 4.02,
-      "ytd": -44.9,
+      "value": 48540.5,
+      "move1": -0.87,
+      "move5": -1.32,
+      "ytd": -45.3,
       "as_of": "2026-12-29",
       "error": false
     },
     "ETH-USD": {
       "name": "以太幣",
-      "value": 1571.08,
-      "move1": -0.41,
-      "move5": 3.08,
-      "ytd": -47.64,
+      "value": 1557.39,
+      "move1": -0.99,
+      "move5": -0.17,
+      "ytd": -48.09,
       "as_of": "2026-12-29",
       "error": false
     },
@@ -144,16 +144,16 @@
     }
   },
   "chips": {
-    "date": "2026-12-28",
-    "foreign": 17.06,
-    "trust": 23.44,
-    "dealer": -6.28,
-    "total": 34.23,
+    "date": "2026-12-29",
+    "foreign": 224.44,
+    "trust": 80.55,
+    "dealer": 73.43,
+    "total": 378.42,
     "futures_net": -98632,
     "futures_long": 6590,
     "futures_short": 105222,
-    "margin_balance": 4177.34,
-    "maintenance": 152.83,
+    "margin_balance": null,
+    "maintenance": null,
     "matched": "1244/1255"
   },
   "etfs": [
@@ -163,13 +163,13 @@
       "as_of": "2026-12-29",
       "close": 204.3,
       "move": 1.67,
-      "temp": 42.4,
+      "temp": 46.6,
       "zone": "中性常態（紀律續抱區）",
       "subscores": {
         "short": 48.5,
         "bias": 28.5,
         "level": 33.7,
-        "sentiment": 66.7
+        "sentiment": 87.7
       },
       "rsi": 50.7,
       "pct_b": 0.463,
@@ -856,13 +856,13 @@
       "as_of": "2026-12-29",
       "close": 90.8,
       "move": 2.19,
-      "temp": 42.9,
+      "temp": 47.1,
       "zone": "中性常態（紀律續抱區）",
       "subscores": {
         "short": 50.1,
         "bias": 29.0,
         "level": 33.3,
-        "sentiment": 66.7
+        "sentiment": 87.7
       },
       "rsi": 51.4,
       "pct_b": 0.489,
@@ -1549,13 +1549,13 @@
       "as_of": "2026-12-29",
       "close": 45.62,
       "move": 2.38,
-      "temp": 43.4,
+      "temp": 47.6,
       "zone": "中性常態（紀律續抱區）",
       "subscores": {
         "short": 47.3,
         "bias": 29.3,
         "level": 38.0,
-        "sentiment": 66.7
+        "sentiment": 87.7
       },
       "rsi": 49.0,
       "pct_b": 0.456,
