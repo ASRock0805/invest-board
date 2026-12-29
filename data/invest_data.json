@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29 16:42",
+  "generated_at": "2026-12-29 16:45",
   "mode": "postmarket",
   "mode_label": "盤後",
   "tw_date": "2026-12-29",
@@ -72,10 +72,10 @@
     },
     "TWD=X": {
       "name": "美元兌新台幣",
-      "value": 33.012,
-      "move1": 0.08,
-      "move5": -0.28,
-      "ytd": 5.46,
+      "value": 33.049,
+      "move1": 0.19,
+      "move5": -0.17,
+      "ytd": 5.58,
       "as_of": "2026-12-29",
       "error": false
     },
@@ -90,28 +90,28 @@
     },
     "^VIX": {
       "name": "波動率指數",
-      "value": 15.51,
-      "move1": 0.52,
-      "move5": -8.76,
-      "ytd": 6.89,
+      "value": 15.55,
+      "move1": 0.78,
+      "move5": -8.53,
+      "ytd": 7.17,
       "as_of": "2026-12-29",
       "error": false
     },
     "BTC-USD": {
       "name": "比特幣",
-      "value": 48741.5,
-      "move1": -0.46,
-      "move5": -0.91,
-      "ytd": -45.07,
+      "value": 48765.4609,
+      "move1": -0.41,
+      "move5": -0.86,
+      "ytd": -45.04,
       "as_of": "2026-12-29",
       "error": false
     },
     "ETH-USD": {
       "name": "以太幣",
-      "value": 1562.14,
-      "move1": -0.68,
-      "move5": 0.14,
-      "ytd": -47.94,
+      "value": 1563.0699,
+      "move1": -0.62,
+      "move5": 0.2,
+      "ytd": -47.9,
       "as_of": "2026-12-29",
       "error": false
     },
@@ -169,7 +169,7 @@
         "short": 48.5,
         "bias": 28.5,
         "level": 33.7,
-        "sentiment": 87.5
+        "sentiment": 87.3
       },
       "rsi": 50.7,
       "pct_b": 0.463,
@@ -856,13 +856,13 @@
       "as_of": "2026-12-29",
       "close": 90.8,
       "move": 2.19,
-      "temp": 47.1,
+      "temp": 47.0,
       "zone": "中性常態（紀律續抱區）",
       "subscores": {
         "short": 50.1,
         "bias": 29.0,
         "level": 33.3,
-        "sentiment": 87.5
+        "sentiment": 87.3
       },
       "rsi": 51.4,
       "pct_b": 0.489,
@@ -1549,13 +1549,13 @@
       "as_of": "2026-12-29",
       "close": 45.62,
       "move": 2.38,
-      "temp": 47.6,
+      "temp": 47.5,
       "zone": "中性常態（紀律續抱區）",
       "subscores": {
         "short": 47.3,
         "bias": 29.3,
         "level": 38.0,
-        "sentiment": 87.5
+        "sentiment": 87.3
       },
       "rsi": 49.0,
       "pct_b": 0.456,
