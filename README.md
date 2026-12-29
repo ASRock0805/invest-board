@@ -9,9 +9,12 @@ anonymized portfolio demo.
 - **Live Dashboard**: https://asrock0805.github.io/invest-board/
 - **Anonymized Portfolio Demo**: https://asrock0805.github.io/invest-board/portfolio/
 
-![Dashboard wide](screenshot-wide.png)
-
-![Dashboard narrow](screenshot-narrow.png)
+<table>
+<tr>
+<td><img src="screenshot-wide.png" width="640" alt="Invest Board dashboard, wide layout"></td>
+<td><img src="screenshot-narrow.png" width="200" alt="Invest Board dashboard, narrow layout"></td>
+</tr>
+</table>
 
 ## Highlights
 
