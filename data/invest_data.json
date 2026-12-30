@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-30 21:29",
-  "mode": "postmarket",
-  "mode_label": "盤後",
+  "generated_at": "2026-12-31 07:57",
+  "mode": "premarket",
+  "mode_label": "盤前",
   "tw_date": "2026-12-30",
-  "us_date": "2026-12-29",
+  "us_date": "2026-12-30",
   "thresholds": {
     "temp_low": 40.0,
     "temp_high": 75.0,
@@ -18,52 +18,52 @@
   "market": {
     "^SOX": {
       "name": "費城半導體指數",
-      "value": 9634.7998,
-      "move1": -1.94,
-      "move5": -4.85,
-      "ytd": 30.77,
-      "as_of": "2026-12-29",
+      "value": 9491.3506,
+      "move1": -1.49,
+      "move5": -1.77,
+      "ytd": 28.83,
+      "as_of": "2026-12-30",
       "error": false
     },
     "TSM": {
       "name": "台積電 ADR",
-      "value": 342.59,
-      "move1": -1.56,
-      "move5": -4.32,
-      "ytd": 7.19,
-      "as_of": "2026-12-29",
+      "value": 341.38,
+      "move1": -0.35,
+      "move5": -1.65,
+      "ytd": 6.81,
+      "as_of": "2026-12-30",
       "error": false
     },
     "^GSPC": {
       "name": "標普 500",
-      "value": 7393.3999,
-      "move1": -0.34,
-      "move5": 0.6,
-      "ytd": 7.8,
-      "as_of": "2026-12-29",
+      "value": 7331.4399,
+      "move1": -0.84,
+      "move5": 0.18,
+      "ytd": 6.9,
+      "as_of": "2026-12-30",
       "error": false
     },
     "^NDX": {
       "name": "那斯達克 100",
-      "value": 27755.7695,
-      "move1": -0.6,
-      "move5": -0.51,
-      "ytd": 10.11,
-      "as_of": "2026-12-29",
+      "value": 27555.1836,
+      "move1": -0.72,
+      "move5": 0.1,
+      "ytd": 9.32,
+      "as_of": "2026-12-30",
       "error": false
     },
     "^DJI": {
       "name": "道瓊工業指數",
-      "value": 50455.9414,
-      "move1": -0.05,
-      "move5": 1.32,
-      "ytd": 4.29,
-      "as_of": "2026-12-29",
+      "value": 49962.5117,
+      "move1": -0.98,
+      "move5": 0.36,
+      "ytd": 3.27,
+      "as_of": "2026-12-30",
       "error": false
     },
     "^TWII": {
       "name": "台灣加權指數",
-      "value": 39075.9102,
+      "value": 39075.91,
       "move1": 0.78,
       "move5": 1.06,
       "ytd": 33.14,
@@ -72,46 +72,46 @@
     },
     "TWD=X": {
       "name": "美元兌新台幣",
-      "value": 33.08,
-      "move1": 0.06,
-      "move5": 0.19,
-      "ytd": 5.68,
+      "value": 33.066,
+      "move1": 0.02,
+      "move5": 0.15,
+      "ytd": 5.63,
       "as_of": "2026-12-30",
       "error": false
     },
     "^TNX": {
       "name": "美債 10 年殖利率",
-      "value": 5.064,
-      "move1": 0.56,
-      "move5": 1.08,
-      "ytd": 20.95,
-      "as_of": "2026-12-29",
+      "value": 5.056,
+      "move1": -0.16,
+      "move5": 0.9,
+      "ytd": 20.75,
+      "as_of": "2026-12-30",
       "error": false
     },
     "^VIX": {
       "name": "波動率指數",
-      "value": 15.53,
-      "move1": -0.13,
-      "move5": -10.49,
-      "ytd": 7.03,
+      "value": 16.82,
+      "move1": 8.17,
+      "move5": -3.05,
+      "ytd": 15.92,
       "as_of": "2026-12-30",
       "error": false
     },
     "BTC-USD": {
       "name": "比特幣",
-      "value": 48545.3281,
-      "move1": 1.07,
-      "move5": -2.63,
-      "ytd": -45.29,
+      "value": 49943.1289,
+      "move1": 3.98,
+      "move5": 0.17,
+      "ytd": -43.71,
       "as_of": "2026-12-30",
       "error": false
     },
     "ETH-USD": {
       "name": "以太幣",
-      "value": 1572.72,
-      "move1": 2.38,
-      "move5": -0.95,
-      "ytd": -47.58,
+      "value": 1595.1,
+      "move1": 3.83,
+      "move5": 0.46,
+      "ytd": -46.84,
       "as_of": "2026-12-30",
       "error": false
     },
@@ -149,12 +149,12 @@
     "trust": 19.6,
     "dealer": 64.05,
     "total": -80.76,
-    "futures_net": -101994,
-    "futures_long": 5134,
-    "futures_short": 107128,
+    "futures_net": -104552,
+    "futures_long": 4192,
+    "futures_short": 108744,
     "margin_balance": 4202.69,
-    "maintenance": 158.35,
-    "matched": "1249/1255"
+    "maintenance": 159.36,
+    "matched": "1242/1254"
   },
   "etfs": [
     {
@@ -163,13 +163,13 @@
       "as_of": "2026-12-30",
       "close": 205.9,
       "move": 0.78,
-      "temp": 46.4,
+      "temp": 46.1,
       "zone": "中性常態（紀律續抱區）",
       "subscores": {
         "short": 54.9,
         "bias": 31.4,
         "level": 35.3,
-        "sentiment": 72.0
+        "sentiment": 70.8
       },
       "rsi": 54.3,
       "pct_b": 0.556,
@@ -235,7 +235,7 @@
       "data_warning": false,
       "anomalies": [],
       "last_ex_date": "2026-11-17",
-      "ex_note": "最近除息日 2026-11-17（43 天前），還原價口徑已調整",
+      "ex_note": "最近除息日 2026-11-17（44 天前），還原價口徑已調整",
       "series": {
         "dates": [
           "2026-07-08",
@@ -856,13 +856,13 @@
       "as_of": "2026-12-30",
       "close": 91.5,
       "move": 0.77,
-      "temp": 46.3,
+      "temp": 46.0,
       "zone": "中性常態（紀律續抱區）",
       "subscores": {
         "short": 55.0,
         "bias": 31.4,
         "level": 34.9,
-        "sentiment": 72.0
+        "sentiment": 70.8
       },
       "rsi": 54.2,
       "pct_b": 0.559,
@@ -1549,13 +1549,13 @@
       "as_of": "2026-12-30",
       "close": 45.76,
       "move": 0.31,
-      "temp": 45.9,
+      "temp": 45.6,
       "zone": "中性常態（紀律續抱區）",
       "subscores": {
         "short": 50.4,
         "bias": 30.4,
         "level": 39.0,
-        "sentiment": 72.0
+        "sentiment": 70.8
       },
       "rsi": 50.6,
       "pct_b": 0.502,
